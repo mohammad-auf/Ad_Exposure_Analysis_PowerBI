@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "84c99d11934151868ac7",
+  "position": {
+    "x": 150,
+    "y": 550,
+    "z": 1000,
+    "height": 76.666666666666671,
+    "width": 981.66666666666674,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The ad's effect is smaller for already-low-activity users (+2.3 sessions) than for mid/high-activity users (+4.2–+4.5). If the goal is activating dormant users, this campaign's targeting reached the wrong segment.",
+                    "textStyle": {
+                      "fontFamily": "Segoe (Bold)",
+                      "fontSize": "14pt",
+                      "color": "#52514e"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

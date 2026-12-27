@@ -1,0 +1,32 @@
+table exposure_rate_by_device
+	lineageTag: dee9a92c-4e95-4a57-ac2f-4e23b188a5bc
+
+	column device_type
+		dataType: string
+		lineageTag: 9ff6c524-e3ea-4085-91b0-da8d9da0cdd5
+		summarizeBy: none
+		sourceColumn: device_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column exposure_rate
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c58e67a1-9dbf-45f3-a365-6106bce470db
+		summarizeBy: none
+		sourceColumn: exposure_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition exposure_rate_by_device = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\aufan\OneDrive\Desktop\Power BI\ad_exposure_project\ad_exposure_project\exposure_rate_by_device.csv"),[Delimiter=",", Columns=2, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"device_type", type text}, {"exposure_rate", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f0a437aad8d4d38b0395",
+  "position": {
+    "x": 241.01083278064044,
+    "y": 569.78861622706324,
+    "z": 1000,
+    "height": 93.339455469959,
+    "width": 770.39878917742294,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The exposed-vs-unexposed gap shrinks from about 1.66 sessions/day on day 0 to about 1.27 sessions/day on day 6 — a ~24% decline. The lift is concentrated right after exposure rather than a lasting habit change",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe (Bold)",
+                      "fontSize": "14pt",
+                      "color": "#52514e"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

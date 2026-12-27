@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "ad_exposure_impact"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9d417ad3-f5f1-4286-acb8-e7ae04f2ff98"
+  }
+}

@@ -1,0 +1,32 @@
+table exposure_rate_by_country
+	lineageTag: e78cad66-0459-4454-87f6-be8151c309a4
+
+	column country
+		dataType: string
+		lineageTag: 52b0ab7a-119c-4331-8708-323d05f566b2
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column exposure_rate
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: f4d1801c-09d5-49a0-96ca-cb0b52058c87
+		summarizeBy: none
+		sourceColumn: exposure_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition exposure_rate_by_country = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\aufan\OneDrive\Desktop\Power BI\ad_exposure_project\ad_exposure_project\exposure_rate_by_country.csv"),[Delimiter=",", Columns=2, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"country", type text}, {"exposure_rate", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY25SU10",
+      "reportVersionAtImport": {
+        "visual": "2.1.0",
+        "report": "3.0.0",
+        "page": "2.3.0"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ff205c7eb4a80d0b01a8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "effect_by_tier"
+              }
+            },
+            "Property": "tier_order"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      }
+    ]
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY25SU10",
+          "path": "BaseThemes/CY25SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "cover_background10172141409647872.png",
+          "path": "cover_background10172141409647872.png",
+          "type": "Image"
+        },
+        {
+          "name": "cover_background1291137760324782.png",
+          "path": "cover_background1291137760324782.png",
+          "type": "Image"
+        },
+        {
+          "name": "cover_background2795935293164482.png",
+          "path": "cover_background2795935293164482.png",
+          "type": "Image"
+        },
+        {
+          "name": "cover_background3739273513031188.png",
+          "path": "cover_background3739273513031188.png",
+          "type": "Image"
+        },
+        {
+          "name": "cover_background6919905551900601.png",
+          "path": "cover_background6919905551900601.png",
+          "type": "Image"
+        },
+        {
+          "name": "cover_background8504593754565053.png",
+          "path": "cover_background8504593754565053.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

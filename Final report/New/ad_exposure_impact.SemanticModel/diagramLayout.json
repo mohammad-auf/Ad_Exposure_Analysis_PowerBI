@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 334.18475118062986,
+            "y": -50
+          },
+          "nodeIndex": "analysis_dataset",
+          "nodeLineageTag": "acf00a90-a7c5-46e0-8756-8b3ca25d6e88",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 852.36163941536,
+            "y": 73.999999999999972
+          },
+          "nodeIndex": "daily_decay",
+          "nodeLineageTag": "4e9e4516-4110-46ce-abb4-0306187391bf",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1136.36163941536,
+            "y": 49.999999999999972
+          },
+          "nodeIndex": "effect_by_tier",
+          "nodeLineageTag": "d08f78e0-7257-4b86-95ef-454aaba0d368",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 17.06510917734181
+          },
+          "nodeIndex": "exposure_rate_by_country",
+          "nodeLineageTag": "e78cad66-0459-4454-87f6-be8151c309a4",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.36163941535983,
+            "y": 49.324992632434757
+          },
+          "nodeIndex": "exposure_rate_by_device",
+          "nodeLineageTag": "dee9a92c-4e95-4a57-ac2f-4e23b188a5bc",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1420.36163941536,
+            "y": 25.999999999999972
+          },
+          "nodeIndex": "kpi_cards",
+          "nodeLineageTag": "e9562d5a-9628-4d74-9051-de151c6328aa",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
