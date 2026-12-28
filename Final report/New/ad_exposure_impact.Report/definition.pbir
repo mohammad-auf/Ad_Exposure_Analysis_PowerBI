@@ -1,8 +1,0 @@
-{
-  "version": "4.0",
-  "datasetReference": {
-    "byPath": {
-      "path": "../ad_exposure_impact.SemanticModel"
-    }
-  }
-}
